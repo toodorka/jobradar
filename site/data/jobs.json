@@ -1,23 +1,8 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-11-29T21:17:51+00:00",
+  "generated_at": "2026-11-30T09:53:57+00:00",
   "job_count": 58,
   "jobs": [
-    {
-      "id": "dded366ed8788848",
-      "title": "Preventive Quality Engineer - FMEA & Data Analytics (f/m/div.)",
-      "company": "Bosch",
-      "location": "Cacia, Aveiro, pt",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 76,
-      "why": "Oblast: Quality & Engineering. Veštine: fmea, quality.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162580409",
-      "posted_at": "2026-11-19T18:18:59.845Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
     {
       "id": "d7c66f251abcc26e",
       "title": "Manager, Analytics, Fraud, UK",
@@ -32,6 +17,21 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Tide"
+    },
+    {
+      "id": "37a764a2dc9bd962",
+      "title": "Operations Associate, Courier HR",
+      "company": "Wolt",
+      "location": "Berlin, Germany",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 73,
+      "why": "Oblast: Operations & Projects. Veštine: excel, quality, process improvement, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8428939",
+      "posted_at": "2026-11-30T04:28:04-05:00",
+      "first_seen": "2026-11-30T09:53:57+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
     },
     {
       "id": "ad82b19db8dc25ed",
@@ -184,21 +184,6 @@
       "source": "Wolt"
     },
     {
-      "id": "a7583dd5ef1bdd32",
-      "title": "Senior Security Operations Responder",
-      "company": "Tide",
-      "location": "Bulgaria",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 67,
-      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8204664003",
-      "posted_at": "2026-11-23T23:39:48-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
       "id": "b9e87c959ce88057",
       "title": "Senior Security Operations Responder",
       "company": "Tide",
@@ -208,6 +193,21 @@
       "score": 67,
       "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8209101003",
+      "posted_at": "2026-11-23T23:39:48-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
+    },
+    {
+      "id": "a7583dd5ef1bdd32",
+      "title": "Senior Security Operations Responder",
+      "company": "Tide",
+      "location": "Bulgaria",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 67,
+      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8204664003",
       "posted_at": "2026-11-23T23:39:48-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
@@ -424,6 +424,81 @@
       "source": "Aleph"
     },
     {
+      "id": "a2541b51bdd7155e",
+      "title": "Responsable Logistique & Supply Chain Site (H/F)",
+      "company": "Continental",
+      "location": "Sarreguemines, Grand Est, fr",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 61,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000164008769",
+      "posted_at": "2026-11-27T10:49:16.823Z",
+      "first_seen": "2026-11-27T21:58:34+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "a42698f063e4b647",
+      "title": "Werkstudent - HR Operations/ Personalabteilung Vergölst (m/w/d) - REF100827X",
+      "company": "Continental",
+      "location": "Hannover, NDS, de",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000163679059",
+      "posted_at": "2026-11-25T12:53:03.317Z",
+      "first_seen": "2026-11-25T22:34:18+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "f7ec3be2a1890531",
+      "title": "Senior Security Operations Specialist (SOC) - Tires",
+      "company": "Continental",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000163473719",
+      "posted_at": "2026-11-24T14:35:25.887Z",
+      "first_seen": "2026-11-24T23:01:59+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "d5577eecbec1f2fc",
+      "title": "HR Sustainability & Reporting Specialist (determined) - Tires",
+      "company": "Continental",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 61,
+      "why": "Oblast: Business Analysis & BI. Veštine: reporting.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000162523729",
+      "posted_at": "2026-11-19T14:10:37.795Z",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "0cd9fd01c2ece0bd",
+      "title": "Quality and Manufacturing Tools Coordinator- Tires",
+      "company": "Continental",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 61,
+      "why": "Oblast: Quality & Engineering. Veštine: quality.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000142866909",
+      "posted_at": "2026-08-11T12:42:34.427Z",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
       "id": "79c15ce188f03c84",
       "title": "Pflichtpraktikum Purchasing Quality and Technology",
       "company": "Bosch",
@@ -512,81 +587,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "a2541b51bdd7155e",
-      "title": "Responsable Logistique & Supply Chain Site (H/F)",
-      "company": "Continental",
-      "location": "Sarreguemines, Grand Est, fr",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000164008769",
-      "posted_at": "2026-11-27T10:49:16.823Z",
-      "first_seen": "2026-11-27T21:58:34+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "a42698f063e4b647",
-      "title": "Werkstudent - HR Operations/ Personalabteilung Vergölst (m/w/d) - REF100827X",
-      "company": "Continental",
-      "location": "Hannover, NDS, de",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000163679059",
-      "posted_at": "2026-11-25T12:53:03.317Z",
-      "first_seen": "2026-11-25T22:34:18+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "f7ec3be2a1890531",
-      "title": "Senior Security Operations Specialist (SOC) - Tires",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000163473719",
-      "posted_at": "2026-11-24T14:35:25.887Z",
-      "first_seen": "2026-11-24T23:01:59+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "d5577eecbec1f2fc",
-      "title": "HR Sustainability & Reporting Specialist (determined) - Tires",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 61,
-      "why": "Oblast: Business Analysis & BI. Veštine: reporting.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000162523729",
-      "posted_at": "2026-11-19T14:10:37.795Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "0cd9fd01c2ece0bd",
-      "title": "Quality and Manufacturing Tools Coordinator- Tires",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 61,
-      "why": "Oblast: Quality & Engineering. Veštine: quality.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000142866909",
-      "posted_at": "2026-08-11T12:42:34.427Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
     },
     {
       "id": "ee0f27bed4010428",
@@ -679,6 +679,36 @@
       "source": "Aleph"
     },
     {
+      "id": "5235cdf8750f5612",
+      "title": "IT EDI Integration Project Coordinator",
+      "company": "Continental",
+      "location": "Lousado, Braga, pt",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000162307705",
+      "posted_at": "2026-11-18T14:22:05.968Z",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "7ca4a9a080f3dac6",
+      "title": "Pflichtpraktikum KI & Digital Transformation im Projektmanagement",
+      "company": "Bosch",
+      "location": "Lohr am Main, BY, de",
+      "region": "EU",
+      "category": "Innovation & Transformation",
+      "score": 58,
+      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164246034",
+      "posted_at": "2026-11-30T08:48:39.293Z",
+      "first_seen": "2026-11-30T09:53:57+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
       "id": "8de8d1330a5cbaea",
       "title": "Commercial Project Manager / Project Controller (AFAS Specialist) | Bosch Building Technologies",
       "company": "Bosch",
@@ -769,21 +799,6 @@
       "source": "Bosch"
     },
     {
-      "id": "83a63d05dd759e6d",
-      "title": "Pflichtpraktikum KI & Digital Transformation im Projektmanagement",
-      "company": "Bosch",
-      "location": "Lohr am Main, BY, de",
-      "region": "EU",
-      "category": "Innovation & Transformation",
-      "score": 58,
-      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000163706744",
-      "posted_at": "2026-11-25T15:01:08.872Z",
-      "first_seen": "2026-11-25T22:34:18+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "6e3bd752c50334f1",
       "title": "Commercial Buyer (f/m/div.)",
       "company": "Bosch",
@@ -857,21 +872,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "5235cdf8750f5612",
-      "title": "IT EDI Integration Project Coordinator",
-      "company": "Continental",
-      "location": "Lousado, Braga, pt",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000162307705",
-      "posted_at": "2026-11-18T14:22:05.968Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
     }
   ],
   "sources": [
@@ -882,7 +882,7 @@
     },
     {
       "name": "Bosch",
-      "count": 22,
+      "count": 21,
       "status": "ok"
     },
     {
@@ -922,7 +922,7 @@
     },
     {
       "name": "Wolt",
-      "count": 11,
+      "count": 12,
       "status": "ok"
     }
   ],
