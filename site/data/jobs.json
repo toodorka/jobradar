@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-11-30T09:53:57+00:00",
-  "job_count": 58,
+  "generated_at": "2026-12-01T03:53:10+00:00",
+  "job_count": 61,
   "jobs": [
     {
       "id": "d7c66f251abcc26e",
@@ -52,14 +52,29 @@
       "id": "d4a7fa8815154a25",
       "title": "Senior Specialist, Market Planning",
       "company": "Wolt",
-      "location": "Berlin, Germany; Helsinki, Finland",
+      "location": "Berlin, Germany",
       "region": "EU",
       "category": "Supply Chain & Logistics",
       "score": 73,
       "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
-      "posted_at": "2026-11-25T09:07:11-05:00",
+      "posted_at": "2026-11-30T13:22:04-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "ebd3b364d8aeccc9",
+      "title": "Senior Specialist, Market Planning - Finland",
+      "company": "Wolt",
+      "location": "Helsinki, Finland",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
+      "posted_at": "2026-11-30T13:22:56-05:00",
+      "first_seen": "2026-12-01T03:53:10+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
     },
@@ -184,21 +199,6 @@
       "source": "Wolt"
     },
     {
-      "id": "b9e87c959ce88057",
-      "title": "Senior Security Operations Responder",
-      "company": "Tide",
-      "location": "Lithuania",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 67,
-      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8209101003",
-      "posted_at": "2026-11-23T23:39:48-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
       "id": "a7583dd5ef1bdd32",
       "title": "Senior Security Operations Responder",
       "company": "Tide",
@@ -208,6 +208,21 @@
       "score": 67,
       "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8204664003",
+      "posted_at": "2026-11-23T23:39:48-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
+    },
+    {
+      "id": "b9e87c959ce88057",
+      "title": "Senior Security Operations Responder",
+      "company": "Tide",
+      "location": "Lithuania",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 67,
+      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8209101003",
       "posted_at": "2026-11-23T23:39:48-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
@@ -254,21 +269,6 @@
       "why": "Oblast: Operations & Projects. Veštine: excel, operations, logistics.",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8355816",
       "posted_at": "2026-11-25T07:10:30-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "badd59ff8bb0a8f3",
-      "title": "Strategy & Operations Manager, Pricing & Affordability",
-      "company": "Wolt",
-      "location": "Berlin, Germany",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 67,
-      "why": "Oblast: Operations & Projects. Veštine: excel, quality, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8372485",
-      "posted_at": "2026-11-25T09:07:11-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
@@ -377,6 +377,21 @@
       "first_seen": "2026-11-24T00:52:29+00:00",
       "visa_mentioned": false,
       "source": "Aleph"
+    },
+    {
+      "id": "01ecbc92d5001032",
+      "title": "Pflichtpraktikum im Bereich Automotive Einkauf - Supply Chain Risk Management",
+      "company": "Bosch",
+      "location": "Stuttgart, BW, de",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 64,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: risk management, supply chain.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164304965",
+      "posted_at": "2026-11-30T13:46:06.674Z",
+      "first_seen": "2026-12-01T03:53:10+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "7f4d8ba66759e12e",
@@ -499,6 +514,21 @@
       "source": "Continental"
     },
     {
+      "id": "e685043fef8e063e",
+      "title": "Global CRM Manager – Focus Sales Operations & Governance (w/m/div.)",
+      "company": "Bosch",
+      "location": "Gunzenhausen, BY, de",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164264619",
+      "posted_at": "2026-11-30T10:16:16.806Z",
+      "first_seen": "2026-12-01T03:53:10+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
       "id": "79c15ce188f03c84",
       "title": "Pflichtpraktikum Purchasing Quality and Technology",
       "company": "Bosch",
@@ -574,19 +604,19 @@
       "source": "Bosch"
     },
     {
-      "id": "dc06414459a845ac",
-      "title": "Werkstudent im Bereich Sales Operations (w/m/div.)",
-      "company": "Bosch",
-      "location": "Wernau (Neckar), BW, de",
+      "id": "daa49480a0475824",
+      "title": "IT Project Manager – Finance & Digital Transformation",
+      "company": "Aleph",
+      "location": "Madrid, Spain",
       "region": "EU",
       "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162716429",
-      "posted_at": "2026-11-20T11:48:19.907Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
+      "posted_at": null,
+      "first_seen": "2026-11-24T00:52:29+00:00",
       "visa_mentioned": false,
-      "source": "Bosch"
+      "source": "Aleph"
     },
     {
       "id": "ee0f27bed4010428",
@@ -664,21 +694,6 @@
       "source": "Endava"
     },
     {
-      "id": "daa49480a0475824",
-      "title": "IT Project Manager – Finance & Digital Transformation",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "5235cdf8750f5612",
       "title": "IT EDI Integration Project Coordinator",
       "company": "Continental",
@@ -692,6 +707,36 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Continental"
+    },
+    {
+      "id": "7b02713c490f9a3e",
+      "title": "Pflichtpraktikum im Bereich Prozessmanagement & AI Transformation",
+      "company": "Bosch",
+      "location": "Stuttgart, BW, de",
+      "region": "EU",
+      "category": "Innovation & Transformation",
+      "score": 58,
+      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164296049",
+      "posted_at": "2026-11-30T13:03:30.964Z",
+      "first_seen": "2026-12-01T03:53:10+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "42d278fe38d2d53c",
+      "title": "Ebike Battery Project Manager /McP kéziszerszámgyár/",
+      "company": "Bosch",
+      "location": "Miskolc, hu",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164262449",
+      "posted_at": "2026-11-30T10:04:37.500Z",
+      "first_seen": "2026-12-01T03:53:10+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "7ca4a9a080f3dac6",
@@ -882,7 +927,7 @@
     },
     {
       "name": "Bosch",
-      "count": 21,
+      "count": 24,
       "status": "ok"
     },
     {
