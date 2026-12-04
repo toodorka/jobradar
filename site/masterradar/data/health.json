@@ -1,131 +1,138 @@
 {
-  "generatedAt": "2026-12-03",
+  "generatedAt": "2026-12-04",
   "info": "Tehnicka provera zvaničnih web stranica. NE potvrđuje rok niti finansiranje.",
   "sources": {
     "euroculture": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://www.euroculturemaster.eu/application-procedure",
       "reachable": true,
       "lastChangedAt": "2026-11-23",
       "fingerprint": "cf91dfc0f13899402d78"
     },
     "glocal": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://globallocal-erasmusmundus.eu/how-to-apply/",
       "reachable": true,
       "lastChangedAt": null,
       "fingerprint": "be909941a34ce755181a"
     },
     "polimi": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://dynamicpoli.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
       "reachable": true,
-      "lastChangedAt": "2026-12-03",
-      "fingerprint": "be5b848d34425faffdfd"
-    },
-    "clide": {
-      "checkedAt": "2026-12-03",
-      "url": "https://clide.umk.pl/pages/apply/",
-      "reachable": null,
-      "lastChangedAt": "2026-11-27",
-      "fingerprint": "572b1251aae17c0a6e82",
-      "error": "HTTPError"
+      "lastChangedAt": "2026-12-04",
+      "fingerprint": "4ab004d3fdc90a1b02bc"
     },
     "mapp": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://www.mundusmapp.org/admissions-calendar/",
       "reachable": true,
       "lastChangedAt": "2026-11-30",
       "fingerprint": "616c25f7bdc144739b0a"
     },
     "maastricht": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
       "reachable": true,
-      "lastChangedAt": "2026-12-03",
-      "fingerprint": "bfed2b0485d34ee17c97"
+      "lastChangedAt": "2026-12-04",
+      "fingerprint": "ee3c48e2d75f13234089"
     },
-    "meta40": {
-      "checkedAt": "2026-12-03",
-      "url": "https://portal.master-meta4-0.eu/index.php",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "8c9b079cf4dd27f28b48"
+    "clide": {
+      "checkedAt": "2026-12-04",
+      "url": "https://clide.umk.pl/pages/apply/",
+      "reachable": null,
+      "lastChangedAt": "2026-11-27",
+      "fingerprint": "572b1251aae17c0a6e82",
+      "error": "HTTPError"
     },
     "noha": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://www.nohanet.org/masters",
       "reachable": true,
       "lastChangedAt": "2026-11-27",
       "fingerprint": "55ceecd0df06030696ff"
     },
-    "padova": {
-      "checkedAt": "2026-12-03",
-      "url": "https://www.unipd.it/en/corsi-di-laurea/management-engineering-study-track",
+    "meta40": {
+      "checkedAt": "2026-12-04",
+      "url": "https://portal.master-meta4-0.eu/index.php",
       "reachable": true,
-      "lastChangedAt": "2026-11-25",
-      "fingerprint": "8cc288928ef38fb451fa"
+      "lastChangedAt": null,
+      "fingerprint": "8c9b079cf4dd27f28b48"
+    },
+    "kaist": {
+      "checkedAt": "2026-12-04",
+      "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
+      "reachable": true,
+      "lastChangedAt": "2026-12-04",
+      "fingerprint": "73657d236f0b06c83b2a"
     },
     "mbzuai": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
       "reachable": null,
       "lastChangedAt": null,
       "fingerprint": null,
       "error": "HTTPError"
     },
-    "kaist": {
-      "checkedAt": "2026-12-03",
-      "url": "https://admission.kaist.ac.kr/intl-graduate/Admission/YearlyTimelines",
-      "reachable": true,
-      "lastChangedAt": "2026-12-02",
-      "fingerprint": "7feaa648eb8cef8cfe91"
-    },
-    "hbku": {
-      "checkedAt": "2026-12-03",
-      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tabid=programs_and_requirements",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "d937c2de14e1efba3193"
-    },
-    "stanford": {
-      "checkedAt": "2026-12-03",
-      "url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "82afb094cca850ce9fc8"
-    },
     "xiamen": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://admissions.xmu.edu.cn/info/1061/4630.htm",
       "reachable": true,
       "lastChangedAt": null,
       "fingerprint": "b4c15382168739f17ffd"
     },
+    "padova": {
+      "checkedAt": "2026-12-04",
+      "url": "https://www.unipd.it/en/corsi-di-laurea/management-engineering-study-track",
+      "reachable": true,
+      "lastChangedAt": "2026-11-25",
+      "fingerprint": "8cc288928ef38fb451fa"
+    },
+    "changan": {
+      "checkedAt": "2026-12-04",
+      "url": "https://ies.chd.edu.cn/en/2026/1109/c8645a263520/page.htm",
+      "reachable": true,
+      "lastChangedAt": "2026-11-27",
+      "fingerprint": "f46d5aa772ca737e3673"
+    },
+    "gks": {
+      "checkedAt": "2026-12-04",
+      "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
+      "reachable": true,
+      "lastChangedAt": null,
+      "fingerprint": "450ee45787a92e92bf20"
+    },
+    "kdi": {
+      "checkedAt": "2026-12-04",
+      "url": "https://www.kdischool.ac.kr/menu.es?mid=a40203000000",
+      "reachable": true,
+      "lastChangedAt": null,
+      "fingerprint": "b8b4cb4a9a1043f80ceb"
+    },
     "fulbright": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://rs.usembassy.gov/fulbright-graduate-study-program-competition-2027-2028/",
       "reachable": null,
       "lastChangedAt": null,
       "fingerprint": null,
       "error": "HTTPError"
     },
-    "changan": {
-      "checkedAt": "2026-12-03",
-      "url": "https://ies.chd.edu.cn/en/2026/1109/c8645a263520/page.htm",
-      "reachable": true,
-      "lastChangedAt": "2026-11-27",
-      "fingerprint": "f46d5aa772ca737e3673"
-    },
-    "kdi": {
-      "checkedAt": "2026-12-03",
-      "url": "https://www.kdischool.ac.kr/menu.es?mid=a40203000000",
+    "stanford": {
+      "checkedAt": "2026-12-04",
+      "url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
       "reachable": true,
       "lastChangedAt": null,
-      "fingerprint": "b8b4cb4a9a1043f80ceb"
+      "fingerprint": "82afb094cca850ce9fc8"
+    },
+    "hbku": {
+      "checkedAt": "2026-12-04",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tabid=programs_and_requirements",
+      "reachable": true,
+      "lastChangedAt": null,
+      "fingerprint": "d937c2de14e1efba3193"
     },
     "gemma": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://gemmaerasmusmundus.eu/information/presentation/applying/students",
       "reachable": null,
       "lastChangedAt": null,
@@ -133,18 +140,11 @@
       "error": "URLError"
     },
     "kaust": {
-      "checkedAt": "2026-12-03",
+      "checkedAt": "2026-12-04",
       "url": "https://tie.kaust.edu.sa/",
       "reachable": true,
       "lastChangedAt": "2026-11-23",
       "fingerprint": "94f839855efb0718205a"
-    },
-    "gks": {
-      "checkedAt": "2026-12-03",
-      "url": "https://www.studyinkorea.go.kr/ko/plan/scholarship.do",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "450ee45787a92e92bf20"
     }
   }
 }
