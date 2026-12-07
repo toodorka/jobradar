@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-06T21:17:52+00:00",
-  "job_count": 57,
+  "generated_at": "2026-12-07T09:51:20+00:00",
+  "job_count": 54,
   "jobs": [
     {
       "id": "a6cc0e3429e68e39",
@@ -167,36 +167,6 @@
       "first_seen": "2026-12-03T09:04:33+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "a7583dd5ef1bdd32",
-      "title": "Senior Security Operations Responder",
-      "company": "Tide",
-      "location": "Bulgaria",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 67,
-      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8204664003",
-      "posted_at": "2026-12-01T04:04:20-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
-      "id": "b9e87c959ce88057",
-      "title": "Senior Security Operations Responder",
-      "company": "Tide",
-      "location": "Lithuania",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 67,
-      "why": "Oblast: Operations & Projects. Veštine: excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8209101003",
-      "posted_at": "2026-12-01T04:04:15-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
     },
     {
       "id": "74ed4c6663cf6d2e",
@@ -649,21 +619,6 @@
       "source": "Endava"
     },
     {
-      "id": "5235cdf8750f5612",
-      "title": "IT EDI Integration Project Coordinator",
-      "company": "Continental",
-      "location": "Lousado, Braga, pt",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000162307705",
-      "posted_at": "2026-11-18T14:22:05.968Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
       "id": "cd4d7ea798e91653",
       "title": "Masterarbeit Innovationsmanagement in der Baumaschinenindustrie - Trend- & Foresight-Analyse für Off- Highway-Antriebstechnik",
       "company": "Bosch",
@@ -872,7 +827,7 @@
     },
     {
       "name": "Continental",
-      "count": 6,
+      "count": 5,
       "status": "ok"
     },
     {
@@ -902,7 +857,7 @@
     },
     {
       "name": "Tide",
-      "count": 4,
+      "count": 2,
       "status": "ok"
     },
     {
