@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06",
+  "generatedAt": "2026-12-07",
   "source": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
   "description": "Automatski otkriveni kandidati, bez potvrđenih stipendija i rokova.",
   "pagesScanned": 10,
@@ -629,6 +629,32 @@
       "tuitionEuro": null
     },
     {
+      "id": "eu-073fe8e201ae",
+      "title": "Erasmus Mundus Master of Science in HVDC and Converter-based Power Systems Engineering",
+      "university": "Erasmus Mundus katalog — proveriti konzorcijum",
+      "country": "EU / Erasmus Mundus",
+      "region": "Evropa",
+      "area": "Javne politike & NGO",
+      "deadline": null,
+      "deadlineNote": "nepotvrđeno — proveri zvanični sajt",
+      "funding": "unknown",
+      "fit": 74,
+      "why": "Nov kandidat pronađen u zvaničnom katalogu Erasmus Mundus. Tematska srodnost je automatski procenjena.",
+      "money": "NEPROVERENO: katalog ne garantuje stipendiju za 2027. godinu.",
+      "url": "https://www.dcmaps.eu/",
+      "documents": [
+        "CV",
+        "Diploma i transkript",
+        "Jezik",
+        "Motivaciono pismo",
+        "Preporuke"
+      ],
+      "caution": "Automatski otkriveno, NIJE potvrđena dostupnost programa za 2027, stipendija, školarina, rok, pravo na drugi master ili prijava za državljane Srbije.",
+      "sourceType": "automatski pronađeno u zvaničnom Erasmus katalogu",
+      "candidate": true,
+      "tuitionEuro": null
+    },
+    {
       "id": "eu-3eeca005b0f6",
       "title": "European Master in Dynamics of Renewables-based Power Systems",
       "university": "Erasmus Mundus katalog — proveriti konzorcijum",
@@ -694,6 +720,32 @@
       "why": "Nov kandidat pronađen u zvaničnom katalogu Erasmus Mundus. Tematska srodnost je automatski procenjena.",
       "money": "NEPROVERENO: katalog ne garantuje stipendiju za 2027. godinu.",
       "url": "https://www.multiphase-master.eu/",
+      "documents": [
+        "CV",
+        "Diploma i transkript",
+        "Jezik",
+        "Motivaciono pismo",
+        "Preporuke"
+      ],
+      "caution": "Automatski otkriveno, NIJE potvrđena dostupnost programa za 2027, stipendija, školarina, rok, pravo na drugi master ili prijava za državljane Srbije.",
+      "sourceType": "automatski pronađeno u zvaničnom Erasmus katalogu",
+      "candidate": true,
+      "tuitionEuro": null
+    },
+    {
+      "id": "eu-dff3b0fdf3ca",
+      "title": "Economic policies for new global cooperation and alliances",
+      "university": "Erasmus Mundus katalog — proveriti konzorcijum",
+      "country": "EU / Erasmus Mundus",
+      "region": "Evropa",
+      "area": "Javne politike & NGO",
+      "deadline": null,
+      "deadlineNote": "nepotvrđeno — proveri zvanični sajt",
+      "funding": "unknown",
+      "fit": 72,
+      "why": "Nov kandidat pronađen u zvaničnom katalogu Erasmus Mundus. Tematska srodnost je automatski procenjena.",
+      "money": "NEPROVERENO: katalog ne garantuje stipendiju za 2027. godinu.",
+      "url": "https://www.global-coop.eu/",
       "documents": [
         "CV",
         "Diploma i transkript",
