@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-07T09:51:20+00:00",
-  "job_count": 54,
+  "generated_at": "2026-12-08T02:59:21+00:00",
+  "job_count": 55,
   "jobs": [
     {
       "id": "a6cc0e3429e68e39",
@@ -17,6 +17,21 @@
       "first_seen": "2026-12-02T04:30:31+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
+    },
+    {
+      "id": "d7c66f251abcc26e",
+      "title": "Manager, Analytics, Fraud, UK",
+      "company": "Tide",
+      "location": "Bulgaria",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 73,
+      "why": "Oblast: Business Analysis & BI. Veštine: sql, excel, kpi, reporting.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7834726003",
+      "posted_at": "2026-12-07T12:22:45-05:00",
+      "first_seen": "2026-12-08T02:59:21+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
     },
     {
       "id": "5182bdf7dc04a191",
@@ -150,6 +165,21 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8377764",
       "posted_at": "2026-11-25T07:04:42-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "83a90f2d3af0433c",
+      "title": "Senior Business Systems Analyst, Workday HCM Core & Reporting",
+      "company": "Wolt",
+      "location": "Helsinki, Finland",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 70,
+      "why": "Oblast: Business Analysis & BI. Veštine: excel, reporting, quality, stakeholder.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8456347",
+      "posted_at": "2026-12-07T07:16:52-05:00",
+      "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
     },
@@ -529,21 +559,6 @@
       "source": "Bosch"
     },
     {
-      "id": "daa49480a0475824",
-      "title": "IT Project Manager – Finance & Digital Transformation",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "ee0f27bed4010428",
       "title": "Senior Business Analyst | Prime Brokerage",
       "company": "Endava",
@@ -617,6 +632,51 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Endava"
+    },
+    {
+      "id": "daa49480a0475824",
+      "title": "IT Project Manager – Finance & Digital Transformation",
+      "company": "Aleph",
+      "location": "Madrid, Spain",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
+      "posted_at": null,
+      "first_seen": "2026-11-24T00:52:29+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
+      "id": "d14b96ae89f7885c",
+      "title": "Integrated Assurance Mgr.",
+      "company": "Continental",
+      "location": "Ribeirão, Braga, pt",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 58,
+      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000165795490",
+      "posted_at": "2026-12-07T16:23:07.759Z",
+      "first_seen": "2026-12-08T02:59:21+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "5a4490773a435a2e",
+      "title": "Werkstudent in Digitalization Field Service (w/m/div.)",
+      "company": "Bosch",
+      "location": "München, BY, de",
+      "region": "EU",
+      "category": "Innovation & Transformation",
+      "score": 58,
+      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165770990",
+      "posted_at": "2026-12-07T14:46:51.780Z",
+      "first_seen": "2026-12-08T02:59:21+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "cd4d7ea798e91653",
@@ -767,51 +827,6 @@
       "first_seen": "2026-11-30T09:53:57+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "8de8d1330a5cbaea",
-      "title": "Commercial Project Manager / Project Controller (AFAS Specialist) | Bosch Building Technologies",
-      "company": "Bosch",
-      "location": "Berkel en Rodenrijs, ZH, nl",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164034209",
-      "posted_at": "2026-11-27T13:36:30.656Z",
-      "first_seen": "2026-11-27T21:58:34+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "f001a69399e87542",
-      "title": "Reliability Engineer for Heat Pumps development (f/m/div.)",
-      "company": "Bosch",
-      "location": "Cacia, Aveiro, pt",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 58,
-      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164016849",
-      "posted_at": "2026-11-27T11:35:49.585Z",
-      "first_seen": "2026-11-27T21:58:34+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "16614ee3d194fcb0",
-      "title": "Working Student in Sales Planning",
-      "company": "Bosch",
-      "location": "Cluj-Napoca, CJ, ro",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 58,
-      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164009949",
-      "posted_at": "2026-11-27T10:54:02.537Z",
-      "first_seen": "2026-11-27T21:58:34+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
     }
   ],
   "sources": [
@@ -822,12 +837,12 @@
     },
     {
       "name": "Bosch",
-      "count": 24,
+      "count": 22,
       "status": "ok"
     },
     {
       "name": "Continental",
-      "count": 5,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -857,12 +872,12 @@
     },
     {
       "name": "Tide",
-      "count": 2,
+      "count": 3,
       "status": "ok"
     },
     {
       "name": "Wolt",
-      "count": 9,
+      "count": 10,
       "status": "ok"
     }
   ],
