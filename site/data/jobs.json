@@ -1,23 +1,8 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-08T19:32:33+00:00",
+  "generated_at": "2026-12-09T12:48:06+00:00",
   "job_count": 51,
   "jobs": [
-    {
-      "id": "a6cc0e3429e68e39",
-      "title": "Praktikum Global Supply Chain & Supplier Management",
-      "company": "Bosch",
-      "location": "Ansbach, Mittelfranken, de",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 76,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain, supplier.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164542969",
-      "posted_at": "2026-12-01T12:23:47.779Z",
-      "first_seen": "2026-12-02T04:30:31+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
     {
       "id": "d7c66f251abcc26e",
       "title": "Manager, Analytics, Fraud, UK Market",
@@ -32,66 +17,6 @@
       "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Tide"
-    },
-    {
-      "id": "5182bdf7dc04a191",
-      "title": "EDI Program Manager (WM) (Fixed Term)",
-      "company": "Wolt",
-      "location": "Berlin, Germany",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 73,
-      "why": "Oblast: Operations & Projects. Veštine: sql, excel, quality, supply chain.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8429465",
-      "posted_at": "2026-12-01T09:59:26-05:00",
-      "first_seen": "2026-12-02T04:30:31+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "ad82b19db8dc25ed",
-      "title": "Senior Specialist, Catalog Operations EMEA",
-      "company": "Wolt",
-      "location": "Stockholm, Sweden",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 73,
-      "why": "Oblast: Operations & Projects. Veštine: sql, excel, root cause, quality.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8230146",
-      "posted_at": "2026-11-25T07:35:37-05:00",
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "d4a7fa8815154a25",
-      "title": "Senior Specialist, Market Planning",
-      "company": "Wolt",
-      "location": "Berlin, Germany",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
-      "posted_at": "2026-12-08T04:17:35-05:00",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "ebd3b364d8aeccc9",
-      "title": "Senior Specialist, Market Planning",
-      "company": "Wolt",
-      "location": "Helsinki, Finland",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
-      "posted_at": "2026-12-08T04:17:37-05:00",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
     },
     {
       "id": "82eb4ca510119943",
@@ -152,6 +77,66 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Endava"
+    },
+    {
+      "id": "5182bdf7dc04a191",
+      "title": "EDI Program Manager (WM) (Fixed Term)",
+      "company": "Wolt",
+      "location": "Berlin, Germany",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 73,
+      "why": "Oblast: Operations & Projects. Veštine: sql, excel, quality, supply chain.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8429465",
+      "posted_at": "2026-12-01T09:59:26-05:00",
+      "first_seen": "2026-12-02T04:30:31+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "ad82b19db8dc25ed",
+      "title": "Senior Specialist, Catalog Operations EMEA",
+      "company": "Wolt",
+      "location": "Stockholm, Sweden",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 73,
+      "why": "Oblast: Operations & Projects. Veštine: sql, excel, root cause, quality.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8230146",
+      "posted_at": "2026-11-25T07:35:37-05:00",
+      "first_seen": "2026-11-24T00:52:29+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "ebd3b364d8aeccc9",
+      "title": "Senior Specialist, Market Planning",
+      "company": "Wolt",
+      "location": "Helsinki, Finland",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
+      "posted_at": "2026-12-08T04:17:37-05:00",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "d4a7fa8815154a25",
+      "title": "Senior Specialist, Market Planning",
+      "company": "Wolt",
+      "location": "Berlin, Germany",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
+      "posted_at": "2026-12-08T04:17:35-05:00",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
     },
     {
       "id": "be47a13bd688ed87",
@@ -289,36 +274,6 @@
       "source": "Tide"
     },
     {
-      "id": "eccfc6f1c93d61e2",
-      "title": "Operations Associate, Courier Onboarding",
-      "company": "Wolt",
-      "location": "Zagreb, Croatia",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 64,
-      "why": "Oblast: Operations & Projects. Veštine: excel, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8392867",
-      "posted_at": "2026-11-24T09:39:53-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "de77b0dbc57447fa",
-      "title": "Partner Operations Associate",
-      "company": "Wolt",
-      "location": "Berlin, Germany",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 64,
-      "why": "Oblast: Operations & Projects. Veštine: excel, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8400446",
-      "posted_at": "2026-11-25T09:07:11-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
       "id": "ed4961734f179cd9",
       "title": "Security Operations & Incident Response Analyst",
       "company": "Aleph",
@@ -347,6 +302,36 @@
       "first_seen": "2026-11-24T00:52:29+00:00",
       "visa_mentioned": false,
       "source": "Aleph"
+    },
+    {
+      "id": "eccfc6f1c93d61e2",
+      "title": "Operations Associate, Courier Onboarding",
+      "company": "Wolt",
+      "location": "Zagreb, Croatia",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 64,
+      "why": "Oblast: Operations & Projects. Veštine: excel, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8392867",
+      "posted_at": "2026-11-24T09:39:53-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "f2c5859500dadbb9",
+      "title": "Werkstudent Supplier Material & Quality Management (w/m/div.)",
+      "company": "Bosch",
+      "location": "Dresden, SN, de",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 64,
+      "why": "Oblast: Quality & Engineering. Veštine: quality, supplier.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166208030",
+      "posted_at": "2026-12-09T11:41:10.394Z",
+      "first_seen": "2026-12-09T12:48:06+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "e032457cb03b1d9b",
@@ -529,6 +514,21 @@
       "source": "Bosch"
     },
     {
+      "id": "daa49480a0475824",
+      "title": "IT Project Manager – Finance & Digital Transformation",
+      "company": "Aleph",
+      "location": "Madrid, Spain",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
+      "posted_at": null,
+      "first_seen": "2026-11-24T00:52:29+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
       "id": "ee0f27bed4010428",
       "title": "Senior Business Analyst | Prime Brokerage",
       "company": "Endava",
@@ -604,21 +604,6 @@
       "source": "Endava"
     },
     {
-      "id": "daa49480a0475824",
-      "title": "IT Project Manager – Finance & Digital Transformation",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.lever.co/aleph/dd8e1d03-c3c3-4ca8-a980-3b72711e76c3",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "d14b96ae89f7885c",
       "title": "Integrated Assurance Mgr.",
       "company": "Continental",
@@ -632,6 +617,36 @@
       "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Continental"
+    },
+    {
+      "id": "d89e0ff4cd240bbd",
+      "title": "Bosch Management Consulting Innovation: Consultant, Go-to-Market Practice (f/m/div)",
+      "company": "Bosch",
+      "location": "Gerlingen, BW, de",
+      "region": "EU",
+      "category": "Innovation & Transformation",
+      "score": 58,
+      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219056",
+      "posted_at": "2026-12-09T12:46:20.103Z",
+      "first_seen": "2026-12-09T12:48:06+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "83bd9b6b9c328356",
+      "title": "Director Consulting: Business Strategy, Innovation & New Technologies (f/m/div.)",
+      "company": "Bosch",
+      "location": "Gerlingen, BW, de",
+      "region": "EU",
+      "category": "Innovation & Transformation",
+      "score": 58,
+      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166219069",
+      "posted_at": "2026-12-09T12:45:24.280Z",
+      "first_seen": "2026-12-09T12:48:06+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "d391e3d20de13d49",
@@ -752,21 +767,6 @@
       "first_seen": "2026-12-03T09:04:33+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "8385504dfaf07fa8",
-      "title": "Pflichtpraktikum Bosch Management Consulting - Innovation Pricing, Marketing & Sales",
-      "company": "Bosch",
-      "location": "Gerlingen, BW, de",
-      "region": "EU",
-      "category": "Innovation & Transformation",
-      "score": 58,
-      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000164543379",
-      "posted_at": "2026-12-01T12:26:39.394Z",
-      "first_seen": "2026-12-02T04:30:31+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
     }
   ],
   "sources": [
@@ -777,7 +777,7 @@
     },
     {
       "name": "Bosch",
-      "count": 19,
+      "count": 20,
       "status": "ok"
     },
     {
@@ -817,7 +817,7 @@
     },
     {
       "name": "Wolt",
-      "count": 11,
+      "count": 10,
       "status": "ok"
     }
   ],
