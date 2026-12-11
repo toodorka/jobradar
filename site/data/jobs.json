@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-11T00:13:04+00:00",
-  "job_count": 41,
+  "generated_at": "2026-12-11T16:25:48+00:00",
+  "job_count": 48,
   "jobs": [
     {
       "id": "8514ae96100c1c70",
@@ -94,6 +94,21 @@
       "source": "Wolt"
     },
     {
+      "id": "9b92035f9e1109b1",
+      "title": "Strategy & Operations Manager, EMEA Merchant",
+      "company": "Wolt",
+      "location": "Berlin, Germany",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 73,
+      "why": "Oblast: Operations & Projects. Veštine: excel, kpi, reporting, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8475921",
+      "posted_at": "2026-12-11T06:20:00-05:00",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
       "id": "e62ea208163b0ff2",
       "title": "Quality Assurance Engineer (Desktop Applications)",
       "company": "Endava",
@@ -107,21 +122,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Endava"
-    },
-    {
-      "id": "be47a13bd688ed87",
-      "title": "Logistics Planning Team Manager",
-      "company": "Bosch",
-      "location": "Blaj, Alba, ro",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: logistics.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165014576",
-      "posted_at": "2026-12-03T11:39:09.974Z",
-      "first_seen": "2026-12-04T08:17:57+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
     },
     {
       "id": "0f34fcd8a405ed85",
@@ -304,7 +304,7 @@
       "source": "Aleph"
     },
     {
-      "id": "8d844cfe2864779f",
+      "id": "772147bbee509b88",
       "title": "Head of Supply Chain Benelux (Executive)",
       "company": "Continental",
       "location": "Machelen, Vlaanderen, be",
@@ -312,9 +312,9 @@
       "category": "Supply Chain & Logistics",
       "score": 61,
       "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000166262625",
-      "posted_at": "2026-12-09T15:48:47.142Z",
-      "first_seen": "2026-12-10T04:10:17+00:00",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000166586459",
+      "posted_at": "2026-12-11T06:29:38.433Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
       "visa_mentioned": false,
       "source": "Continental"
     },
@@ -364,6 +364,96 @@
       "source": "Continental"
     },
     {
+      "id": "9cf308abde6e7ab3",
+      "title": "Logistics Planner",
+      "company": "Bosch",
+      "location": "Blaj, Alba, ro",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 61,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: logistics.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166695680",
+      "posted_at": "2026-12-11T16:05:51.296Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "352084282a969134",
+      "title": "Sales Operations & Data Management Specialist",
+      "company": "Bosch",
+      "location": "Budapest, hu",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166658234",
+      "posted_at": "2026-12-11T13:54:58.535Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "17b4e70df556e66d",
+      "title": "V&V Test Manager – Validation Lead / Test Architect",
+      "company": "Bosch",
+      "location": "Budapest, hu",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 61,
+      "why": "Oblast: Quality & Engineering. Veštine: validation.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166626195",
+      "posted_at": "2026-12-11T10:54:03.095Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "7006d614476679c0",
+      "title": "eAxle Transmission Validation Team Leader",
+      "company": "Bosch",
+      "location": "Budapest, hu",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 61,
+      "why": "Oblast: Quality & Engineering. Veštine: validation.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166628140",
+      "posted_at": "2026-12-11T10:53:13.472Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "cec42f08149ada43",
+      "title": "eAxle Validation Engineer",
+      "company": "Bosch",
+      "location": "Budapest, hu",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 61,
+      "why": "Oblast: Quality & Engineering. Veštine: validation.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166625541",
+      "posted_at": "2026-12-11T10:48:46.069Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "9d2bcda02d3c42dc",
+      "title": "HR Operations Specialist in Organizational Management",
+      "company": "Bosch",
+      "location": "Vecsés, hu",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166616264",
+      "posted_at": "2026-12-11T10:01:10.359Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
       "id": "c4b16bf2d52cbcf9",
       "title": "Stage Chargé de projets logistiques / Supply Chain (H/F/N)",
       "company": "Bosch",
@@ -409,51 +499,6 @@
       "source": "Bosch"
     },
     {
-      "id": "3fd84b1fe7194e9c",
-      "title": "Working Student - Operations Master Data",
-      "company": "Bosch",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165066730",
-      "posted_at": "2026-12-03T15:10:07.810Z",
-      "first_seen": "2026-12-04T08:17:57+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "721dd704e160f9ac",
-      "title": "V&V Test Manager – Validation Lead / Test Architect",
-      "company": "Bosch",
-      "location": "Budapest, hu",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 61,
-      "why": "Oblast: Quality & Engineering. Veštine: validation.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165049657",
-      "posted_at": "2026-12-03T14:00:22.827Z",
-      "first_seen": "2026-12-04T08:17:57+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "c4d1d09f7f2861a5",
-      "title": "Working Student in Logistics Automation Projects",
-      "company": "Bosch",
-      "location": "Cluj, Jucu, ro",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: logistics.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165013774",
-      "posted_at": "2026-12-03T11:28:39.755Z",
-      "first_seen": "2026-12-04T08:17:57+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "daa49480a0475824",
       "title": "IT Project Manager – Finance & Digital Transformation",
       "company": "Aleph",
@@ -484,6 +529,21 @@
       "source": "Endava"
     },
     {
+      "id": "6d0a845595bd0f4f",
+      "title": "IT EDI Integration Project Coordinator",
+      "company": "Continental",
+      "location": "Lousado, Braga, pt",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000166640279",
+      "posted_at": "2026-12-11T12:04:51.295Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
       "id": "d14b96ae89f7885c",
       "title": "Integrated Assurance Mgr.",
       "company": "Continental",
@@ -497,6 +557,51 @@
       "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Continental"
+    },
+    {
+      "id": "410343e4e30aa82e",
+      "title": "Senior Commercial Project Manager (Senior Project Controller)",
+      "company": "Bosch",
+      "location": "Berkel en Rodenrijs, ZH, nl",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166638381",
+      "posted_at": "2026-12-11T11:53:41.756Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "68b9b6a8461e1b13",
+      "title": "Logistikmitarbeiter in der Materialflusslogistik im Bereich ATS (w/m/div.) – befristet",
+      "company": "Bosch",
+      "location": "Haßfurt, BY, de",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 58,
+      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166638479",
+      "posted_at": "2026-12-11T11:52:10.145Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "18f9e3c9e5f6d819",
+      "title": "Lead MAE projekt koordinátor | Lead MAE project coordinator",
+      "company": "Bosch",
+      "location": "Miskolc, hu",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166620860",
+      "posted_at": "2026-12-11T10:21:16.997Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "7e9f707704516ba1",
@@ -627,12 +732,12 @@
     },
     {
       "name": "Bosch",
-      "count": 16,
+      "count": 21,
       "status": "ok"
     },
     {
       "name": "Continental",
-      "count": 5,
+      "count": 6,
       "status": "ok"
     },
     {
@@ -667,7 +772,7 @@
     },
     {
       "name": "Wolt",
-      "count": 10,
+      "count": 11,
       "status": "ok"
     }
   ],
