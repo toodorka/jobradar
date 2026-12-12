@@ -9,6 +9,13 @@
       "lastChangedAt": "2026-11-23",
       "fingerprint": "cf91dfc0f13899402d78"
     },
+    "mapp": {
+      "checkedAt": "2026-12-12",
+      "url": "https://www.mundusmapp.org/admissions-calendar/",
+      "reachable": true,
+      "lastChangedAt": "2026-11-30",
+      "fingerprint": "616c25f7bdc144739b0a"
+    },
     "maastricht": {
       "checkedAt": "2026-12-12",
       "url": "https://www.maastrichtuniversity.nl/studeren/toelating-inschrijving/financing-your-studies/scholarships/maastricht-university-nl-high",
@@ -16,26 +23,12 @@
       "lastChangedAt": "2026-12-11",
       "fingerprint": "bfed2b0485d34ee17c97"
     },
-    "glocal": {
-      "checkedAt": "2026-12-12",
-      "url": "https://globallocal-erasmusmundus.eu/how-to-apply/",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "be909941a34ce755181a"
-    },
     "polimi": {
       "checkedAt": "2026-12-12",
       "url": "https://dynamicpoli.polimi.it/en/prospective-students/how-much-does-it-cost/scholarships",
       "reachable": true,
       "lastChangedAt": "2026-12-09",
       "fingerprint": "4ab004d3fdc90a1b02bc"
-    },
-    "mapp": {
-      "checkedAt": "2026-12-12",
-      "url": "https://www.mundusmapp.org/admissions-calendar/",
-      "reachable": true,
-      "lastChangedAt": "2026-11-30",
-      "fingerprint": "616c25f7bdc144739b0a"
     },
     "clide": {
       "checkedAt": "2026-12-12",
@@ -45,12 +38,12 @@
       "fingerprint": "572b1251aae17c0a6e82",
       "error": "HTTPError"
     },
-    "meta40": {
+    "glocal": {
       "checkedAt": "2026-12-12",
-      "url": "https://portal.master-meta4-0.eu/index.php",
+      "url": "https://globallocal-erasmusmundus.eu/how-to-apply/",
       "reachable": true,
       "lastChangedAt": null,
-      "fingerprint": "8c9b079cf4dd27f28b48"
+      "fingerprint": "be909941a34ce755181a"
     },
     "noha": {
       "checkedAt": "2026-12-12",
@@ -58,6 +51,13 @@
       "reachable": true,
       "lastChangedAt": "2026-11-27",
       "fingerprint": "55ceecd0df06030696ff"
+    },
+    "meta40": {
+      "checkedAt": "2026-12-12",
+      "url": "https://portal.master-meta4-0.eu/index.php",
+      "reachable": true,
+      "lastChangedAt": null,
+      "fingerprint": "8c9b079cf4dd27f28b48"
     },
     "padova": {
       "checkedAt": "2026-12-12",
@@ -88,13 +88,6 @@
       "lastChangedAt": null,
       "fingerprint": "b4c15382168739f17ffd"
     },
-    "stanford": {
-      "checkedAt": "2026-12-12",
-      "url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
-      "reachable": true,
-      "lastChangedAt": null,
-      "fingerprint": "82afb094cca850ce9fc8"
-    },
     "changan": {
       "checkedAt": "2026-12-12",
       "url": "https://ies.chd.edu.cn/en/2026/1109/c8645a263520/page.htm",
@@ -117,19 +110,12 @@
       "fingerprint": null,
       "error": "HTTPError"
     },
-    "kaust": {
+    "stanford": {
       "checkedAt": "2026-12-12",
-      "url": "https://tie.kaust.edu.sa/",
-      "reachable": true,
-      "lastChangedAt": "2026-11-23",
-      "fingerprint": "94f839855efb0718205a"
-    },
-    "hbku": {
-      "checkedAt": "2026-12-12",
-      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tabid=programs_and_requirements",
+      "url": "https://msande.stanford.edu/academics-admissions/graduate/admission/ms-admission",
       "reachable": true,
       "lastChangedAt": null,
-      "fingerprint": "d937c2de14e1efba3193"
+      "fingerprint": "82afb094cca850ce9fc8"
     },
     "gemma": {
       "checkedAt": "2026-12-12",
@@ -138,6 +124,20 @@
       "lastChangedAt": null,
       "fingerprint": null,
       "error": "URLError"
+    },
+    "hbku": {
+      "checkedAt": "2026-12-12",
+      "url": "https://www.hbku.edu.qa/en/cse/admission-requirements?tabid=programs_and_requirements",
+      "reachable": true,
+      "lastChangedAt": null,
+      "fingerprint": "d937c2de14e1efba3193"
+    },
+    "kaust": {
+      "checkedAt": "2026-12-12",
+      "url": "https://tie.kaust.edu.sa/",
+      "reachable": true,
+      "lastChangedAt": "2026-11-23",
+      "fingerprint": "94f839855efb0718205a"
     },
     "kaist": {
       "checkedAt": "2026-12-12",
