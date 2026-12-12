@@ -1,6 +1,6 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-11T16:25:48+00:00",
+  "generated_at": "2026-12-12T10:08:22+00:00",
   "job_count": 48,
   "jobs": [
     {
@@ -240,6 +240,21 @@
       "url": "https://jobs.lever.co/aleph/3e87ccca-192b-4559-8911-214b56ad4039",
       "posted_at": null,
       "first_seen": "2026-11-24T00:52:29+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
+      "id": "36154f8de869f800",
+      "title": "Senior Accountant (Finance & Reporting) - Latvia",
+      "company": "Aleph",
+      "location": "Riga, Latvia",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 64,
+      "why": "Oblast: Business Analysis & BI. Veštine: reporting, operations.",
+      "url": "https://jobs.lever.co/aleph/f9f836a0-f1ee-4434-85b4-479d0ad78863",
+      "posted_at": null,
+      "first_seen": "2026-12-12T10:08:22+00:00",
       "visa_mentioned": false,
       "source": "Aleph"
     },
@@ -707,32 +722,17 @@
       "first_seen": "2026-12-04T21:29:38+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "d319fc979f12bef2",
-      "title": "Working Student in Planning Team",
-      "company": "Bosch",
-      "location": "Cluj, Jucu, ro",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 58,
-      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000165187141",
-      "posted_at": "2026-12-04T08:50:03.069Z",
-      "first_seen": "2026-12-04T21:29:38+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
     }
   ],
   "sources": [
     {
       "name": "Aleph",
-      "count": 5,
+      "count": 6,
       "status": "ok"
     },
     {
       "name": "Bosch",
-      "count": 21,
+      "count": 20,
       "status": "ok"
     },
     {
