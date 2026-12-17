@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-17T07:19:15+00:00",
-  "job_count": 67,
+  "generated_at": "2026-12-17T18:26:59+00:00",
+  "job_count": 68,
   "jobs": [
     {
       "id": "c4da86e45a38a3e0",
@@ -319,6 +319,21 @@
       "source": "Aleph"
     },
     {
+      "id": "7bcf2bdbf22f964b",
+      "title": "Local Process Expert – Outbound Logistics (SAP EWM) (f/m/div.)",
+      "company": "Bosch",
+      "location": "Aveiro, pt",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 64,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sap, logistics.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167737349",
+      "posted_at": "2026-12-17T18:13:19.516Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
       "id": "5021036ba34cf7af",
       "title": "Global Operations und Quality Support für Qualitätssicherung (m/w/d)",
       "company": "Bosch",
@@ -409,17 +424,32 @@
       "source": "Aleph"
     },
     {
-      "id": "5d8d91f449a42c94",
-      "title": "Creative & Quality Lead – Home Comfort EMEA (w/m/div.)",
+      "id": "625b3b8a34a8ace4",
+      "title": "PreMaster Programm im Bereich Supply Chain Management (w/m/div)",
       "company": "Bosch",
-      "location": "Wernau (Neckar), BW, de",
+      "location": "Reutlingen, Baden-Württemberg, de",
       "region": "EU",
-      "category": "Quality & Engineering",
+      "category": "Supply Chain & Logistics",
       "score": 61,
-      "why": "Oblast: Quality & Engineering. Veštine: quality.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167430419",
-      "posted_at": "2026-12-16T13:23:45.946Z",
-      "first_seen": "2026-12-16T21:45:17+00:00",
+      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167655253",
+      "posted_at": "2026-12-17T11:52:51.265Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "f149e478319c4f0c",
+      "title": "Commercial Operations Specialist",
+      "company": "Bosch",
+      "location": "Tilburg, NB, nl",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167649929",
+      "posted_at": "2026-12-17T11:23:23.178Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
     },
@@ -494,21 +524,6 @@
       "why": "Oblast: Operations & Projects. Veštine: operations.",
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167368119",
       "posted_at": "2026-12-16T07:19:54.225Z",
-      "first_seen": "2026-12-16T08:56:07+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "1d12ebde6392f171",
-      "title": "Commercial Operations Specialist",
-      "company": "Bosch",
-      "location": "Tilburg, NB, nl",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167304165",
-      "posted_at": "2026-12-15T20:55:52.008Z",
       "first_seen": "2026-12-16T08:56:07+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
@@ -799,6 +814,51 @@
       "source": "Endava"
     },
     {
+      "id": "fac67f7276d56de8",
+      "title": "Team Leader Distribution, Demand & Supply Planning (F/M)",
+      "company": "Bosch",
+      "location": "Łozienica, Województwo zachodniopomorskie, pl",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 58,
+      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167648020",
+      "posted_at": "2026-12-17T11:20:55.004Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "4b8d9bf1b249bdfe",
+      "title": "Projekt koordinátor | Project Coordinator",
+      "company": "Bosch",
+      "location": "Hatvan, hu",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167626709",
+      "posted_at": "2026-12-17T09:38:10.192Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "177da191536cf18c",
+      "title": "Materialplanerare",
+      "company": "Bosch",
+      "location": "Mellansel, Västernorrlands län, se",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 58,
+      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167602931",
+      "posted_at": "2026-12-17T07:40:33.058Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
       "id": "25f3fd70cdb950ec",
       "title": "Masterarbeit Innovationsmanagement in der Baumaschinenindustrie - Trend- & Foresight-Analyse für Off- Highway-Antriebstechnik",
       "company": "Bosch",
@@ -919,51 +979,6 @@
       "source": "Bosch"
     },
     {
-      "id": "7e9f707704516ba1",
-      "title": "Lab Digitalization Team Lead",
-      "company": "Bosch",
-      "location": "Budapest, hu",
-      "region": "EU",
-      "category": "Innovation & Transformation",
-      "score": 58,
-      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166496679",
-      "posted_at": "2026-12-10T16:52:41.520Z",
-      "first_seen": "2026-12-11T00:13:04+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "7549b0ecccc192dd",
-      "title": "Logistikmitarbeiter in der Materialflusslogistik im Bereich Verpackung (w/m/div.) – befristet",
-      "company": "Bosch",
-      "location": "Haßfurt, BY, de",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 58,
-      "why": "Oblast: Supply Chain & Logistics. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166451372",
-      "posted_at": "2026-12-10T13:50:23.743Z",
-      "first_seen": "2026-12-11T00:13:04+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
-      "id": "2fb8535183a78417",
-      "title": "Werkstudent im Digitalization Field Service (w/m/div.)",
-      "company": "Bosch",
-      "location": "München, BY, de",
-      "region": "EU",
-      "category": "Innovation & Transformation",
-      "score": 58,
-      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166450649",
-      "posted_at": "2026-12-10T13:45:14.183Z",
-      "first_seen": "2026-12-11T00:13:04+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "6d0a845595bd0f4f",
       "title": "IT EDI Integration Project Coordinator",
       "company": "Continental",
@@ -1017,7 +1032,7 @@
     },
     {
       "name": "Bosch",
-      "count": 40,
+      "count": 41,
       "status": "ok"
     },
     {
