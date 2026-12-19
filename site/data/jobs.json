@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-18T22:48:53+00:00",
-  "job_count": 53,
+  "generated_at": "2026-12-19T06:13:53+00:00",
+  "job_count": 47,
   "jobs": [
     {
       "id": "c4da86e45a38a3e0",
@@ -64,21 +64,6 @@
       "source": "Wolt"
     },
     {
-      "id": "ebd3b364d8aeccc9",
-      "title": "Senior Specialist, Market Planning",
-      "company": "Wolt",
-      "location": "Helsinki, Finland",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
-      "posted_at": "2026-12-16T13:11:16-05:00",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
       "id": "d4a7fa8815154a25",
       "title": "Senior Specialist, Market Planning",
       "company": "Wolt",
@@ -89,6 +74,21 @@
       "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
       "posted_at": "2026-12-16T08:20:24-05:00",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "ebd3b364d8aeccc9",
+      "title": "Senior Specialist, Market Planning",
+      "company": "Wolt",
+      "location": "Helsinki, Finland",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
+      "posted_at": "2026-12-16T13:11:16-05:00",
       "first_seen": "2026-12-08T19:32:33+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
@@ -244,51 +244,6 @@
       "source": "Wolt"
     },
     {
-      "id": "ed4961734f179cd9",
-      "title": "Security Operations & Incident Response Analyst",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 64,
-      "why": "Oblast: Operations & Projects. Veštine: reporting, operations.",
-      "url": "https://jobs.lever.co/aleph/3e87ccca-192b-4559-8911-214b56ad4039",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "36154f8de869f800",
-      "title": "Senior Accountant (Finance & Reporting) - Latvia",
-      "company": "Aleph",
-      "location": "Riga, Latvia",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 64,
-      "why": "Oblast: Business Analysis & BI. Veštine: reporting, operations.",
-      "url": "https://jobs.lever.co/aleph/f9f836a0-f1ee-4434-85b4-479d0ad78863",
-      "posted_at": null,
-      "first_seen": "2026-12-12T10:08:22+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "bd4046c0c2eca414",
-      "title": "Specialist, Data Intelligence & Analytics",
-      "company": "Aleph",
-      "location": "Riga, Latvia",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 64,
-      "why": "Oblast: Business Analysis & BI. Veštine: sql, reporting.",
-      "url": "https://jobs.lever.co/aleph/d4b2f0c4-cb87-4682-93d5-5e52be18dfde",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "7bcf2bdbf22f964b",
       "title": "Local Process Expert – Outbound Logistics (SAP EWM) (f/m/div.)",
       "company": "Bosch",
@@ -302,111 +257,6 @@
       "first_seen": "2026-12-17T18:26:59+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "17106205dc646b87",
-      "title": "Partnership Operations Specialist - Microsoft Advertising",
-      "company": "Aleph",
-      "location": "Warsaw, Poland",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-      "posted_at": null,
-      "first_seen": "2026-12-16T21:45:17+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "e032457cb03b1d9b",
-      "title": "Tech & Marketing Operations Specialist",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/21f2cd48-7161-44c2-9ed2-a554c13af844",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "becc0d56d231c651",
-      "title": "Tech & Marketing Operations Specialist",
-      "company": "Aleph",
-      "location": "Ljubljana, Slovenia",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/776eebf5-5df0-4f69-b9c4-47b77c30534c",
-      "posted_at": null,
-      "first_seen": "2026-11-24T00:52:29+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "199275746a5300a6",
-      "title": "Market Operations Technician",
-      "company": "Continental",
-      "location": "Lousado, Braga, pt",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000167896144",
-      "posted_at": "2026-12-18T14:19:18.768Z",
-      "first_seen": "2026-12-18T22:48:53+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "debb628ca842412f",
-      "title": "Senior Security Operations Specialist (SOC) - Tires",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000166035119",
-      "posted_at": "2026-12-08T17:33:32.864Z",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "a2541b51bdd7155e",
-      "title": "Responsable Logistique & Supply Chain Site (H/F)",
-      "company": "Continental",
-      "location": "Sarreguemines, Grand Est, fr",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000164008769",
-      "posted_at": "2026-11-27T10:49:16.823Z",
-      "first_seen": "2026-11-27T21:58:34+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "0cd9fd01c2ece0bd",
-      "title": "Quality and Manufacturing Tools Coordinator- Tires",
-      "company": "Continental",
-      "location": "Timișoara, TM, ro",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 61,
-      "why": "Oblast: Quality & Engineering. Veštine: quality.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000142866909",
-      "posted_at": "2026-08-11T12:42:34.427Z",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
     },
     {
       "id": "4a50c995dc6d2d60",
@@ -589,6 +439,66 @@
       "source": "Bosch"
     },
     {
+      "id": "199275746a5300a6",
+      "title": "Market Operations Technician",
+      "company": "Continental",
+      "location": "Lousado, Braga, pt",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000167896144",
+      "posted_at": "2026-12-18T14:19:18.768Z",
+      "first_seen": "2026-12-18T22:48:53+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "debb628ca842412f",
+      "title": "Senior Security Operations Specialist (SOC) - Tires",
+      "company": "Continental",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000166035119",
+      "posted_at": "2026-12-08T17:33:32.864Z",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "a2541b51bdd7155e",
+      "title": "Responsable Logistique & Supply Chain Site (H/F)",
+      "company": "Continental",
+      "location": "Sarreguemines, Grand Est, fr",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 61,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000164008769",
+      "posted_at": "2026-11-27T10:49:16.823Z",
+      "first_seen": "2026-11-27T21:58:34+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "0cd9fd01c2ece0bd",
+      "title": "Quality and Manufacturing Tools Coordinator- Tires",
+      "company": "Continental",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 61,
+      "why": "Oblast: Quality & Engineering. Veštine: quality.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000142866909",
+      "posted_at": "2026-08-11T12:42:34.427Z",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
       "id": "0ecdf6b4c250963a",
       "title": "Senior Business Analyst (Payments/Insurance)",
       "company": "Endava",
@@ -602,36 +512,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Endava"
-    },
-    {
-      "id": "6d0a845595bd0f4f",
-      "title": "IT EDI Integration Project Coordinator",
-      "company": "Continental",
-      "location": "Lousado, Braga, pt",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000166640279",
-      "posted_at": "2026-12-11T12:04:51.295Z",
-      "first_seen": "2026-12-11T16:25:48+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
-    },
-    {
-      "id": "d14b96ae89f7885c",
-      "title": "Integrated Assurance Mgr.",
-      "company": "Continental",
-      "location": "Ribeirão, Braga, pt",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 58,
-      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000165795490",
-      "posted_at": "2026-12-07T16:23:07.759Z",
-      "first_seen": "2026-12-08T02:59:21+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
     },
     {
       "id": "30d845b66dc11b99",
@@ -769,6 +649,36 @@
       "source": "Bosch"
     },
     {
+      "id": "6d0a845595bd0f4f",
+      "title": "IT EDI Integration Project Coordinator",
+      "company": "Continental",
+      "location": "Lousado, Braga, pt",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000166640279",
+      "posted_at": "2026-12-11T12:04:51.295Z",
+      "first_seen": "2026-12-11T16:25:48+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
+      "id": "d14b96ae89f7885c",
+      "title": "Integrated Assurance Mgr.",
+      "company": "Continental",
+      "location": "Ribeirão, Braga, pt",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 58,
+      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Continental/744000165795490",
+      "posted_at": "2026-12-07T16:23:07.759Z",
+      "first_seen": "2026-12-08T02:59:21+00:00",
+      "visa_mentioned": false,
+      "source": "Continental"
+    },
+    {
       "id": "f5ff5536af63ee59",
       "title": "Relentlessly Curious Payments Operations Specialist",
       "company": "YNAB",
@@ -800,11 +710,6 @@
     }
   ],
   "sources": [
-    {
-      "name": "Aleph",
-      "count": 6,
-      "status": "ok"
-    },
     {
       "name": "Bosch",
       "count": 23,
@@ -851,6 +756,11 @@
       "status": "ok"
     }
   ],
-  "source_errors": [],
+  "source_errors": [
+    {
+      "name": "ATS / remote source",
+      "status": "failed"
+    }
+  ],
   "notice": "Podaci su indikativni, ne garantuju otvoren oglas niti radnu vizu."
 }
