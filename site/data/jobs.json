@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-21T07:17:03+00:00",
-  "job_count": 53,
+  "generated_at": "2026-12-21T16:57:12+00:00",
+  "job_count": 51,
   "jobs": [
     {
       "id": "c4da86e45a38a3e0",
@@ -45,21 +45,6 @@
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8429465",
       "posted_at": "2026-12-16T08:20:24-05:00",
       "first_seen": "2026-12-02T04:30:31+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
-      "id": "ad82b19db8dc25ed",
-      "title": "Senior Specialist, Catalog Operations EMEA",
-      "company": "Wolt",
-      "location": "Stockholm, Sweden",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 73,
-      "why": "Oblast: Operations & Projects. Veštine: sql, excel, root cause, quality.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8230146",
-      "posted_at": "2026-12-16T08:20:24-05:00",
-      "first_seen": "2026-11-24T00:52:29+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
     },
@@ -244,21 +229,6 @@
       "source": "Wolt"
     },
     {
-      "id": "7bcf2bdbf22f964b",
-      "title": "Local Process Expert – Outbound Logistics (SAP EWM) (f/m/div.)",
-      "company": "Bosch",
-      "location": "Aveiro, pt",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 64,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sap, logistics.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167737349",
-      "posted_at": "2026-12-17T18:13:19.516Z",
-      "first_seen": "2026-12-17T18:26:59+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "ed4961734f179cd9",
       "title": "Security Operations & Incident Response Analyst",
       "company": "Aleph",
@@ -298,6 +268,51 @@
       "score": 64,
       "why": "Oblast: Business Analysis & BI. Veštine: sql, reporting.",
       "url": "https://jobs.lever.co/aleph/d4b2f0c4-cb87-4682-93d5-5e52be18dfde",
+      "posted_at": null,
+      "first_seen": "2026-12-19T13:15:25+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
+      "id": "924ecaefc7017453",
+      "title": "SAP Intralogistics to Demand Functional Consultant",
+      "company": "Bosch",
+      "location": "Timișoara, TM, ro",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 64,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sap, logistics.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168252865",
+      "posted_at": "2026-12-21T15:03:19.348Z",
+      "first_seen": "2026-12-21T16:57:12+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "7bcf2bdbf22f964b",
+      "title": "Local Process Expert – Outbound Logistics (SAP EWM) (f/m/div.)",
+      "company": "Bosch",
+      "location": "Aveiro, pt",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 64,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sap, logistics.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167737349",
+      "posted_at": "2026-12-17T18:13:19.516Z",
+      "first_seen": "2026-12-17T18:26:59+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "17106205dc646b87",
+      "title": "Partnership Operations Specialist - Microsoft Advertising",
+      "company": "Aleph",
+      "location": "Warsaw, Poland",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
       "posted_at": null,
       "first_seen": "2026-12-19T13:15:25+00:00",
       "visa_mentioned": false,
@@ -362,21 +377,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Continental"
-    },
-    {
-      "id": "4a50c995dc6d2d60",
-      "title": "Commercial Operations Specialist",
-      "company": "Bosch",
-      "location": "Tilburg, NB, nl",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167849693",
-      "posted_at": "2026-12-18T10:31:59.721Z",
-      "first_seen": "2026-12-18T13:54:29+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
     },
     {
       "id": "625b3b8a34a8ace4",
@@ -544,51 +544,6 @@
       "source": "Bosch"
     },
     {
-      "id": "17106205dc646b87",
-      "title": "Partnership Operations Specialist - Microsoft Advertising",
-      "company": "Aleph",
-      "location": "Warsaw, Poland",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "e032457cb03b1d9b",
-      "title": "Tech & Marketing Operations Specialist",
-      "company": "Aleph",
-      "location": "Madrid, Spain",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/21f2cd48-7161-44c2-9ed2-a554c13af844",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "becc0d56d231c651",
-      "title": "Tech & Marketing Operations Specialist",
-      "company": "Aleph",
-      "location": "Ljubljana, Slovenia",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/776eebf5-5df0-4f69-b9c4-47b77c30534c",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "0ecdf6b4c250963a",
       "title": "Senior Business Analyst (Payments/Insurance)",
       "company": "Endava",
@@ -632,6 +587,36 @@
       "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Continental"
+    },
+    {
+      "id": "e0b1e75b56a55509",
+      "title": "Werkstudent Reliability Engineering - Zuverlässigkeit für Brems- & Lenksysteme Vehicle Motion (w/m/div)",
+      "company": "Bosch",
+      "location": "Abstatt, BW, de",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 58,
+      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168226829",
+      "posted_at": "2026-12-21T13:07:17.366Z",
+      "first_seen": "2026-12-21T16:57:12+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
+    },
+    {
+      "id": "7ef59cfbb58fa21d",
+      "title": "Expert Property & Technical Insurance Program Manager (f/m/div.)",
+      "company": "Bosch",
+      "location": "Gerlingen, BW, de",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 58,
+      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168180779",
+      "posted_at": "2026-12-21T08:42:28.498Z",
+      "first_seen": "2026-12-21T16:57:12+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "30d845b66dc11b99",
@@ -782,32 +767,17 @@
       "first_seen": "2026-12-18T13:54:29+00:00",
       "visa_mentioned": false,
       "source": "Remotive"
-    },
-    {
-      "id": "2c53770555c3028c",
-      "title": "Business Analyst",
-      "company": "Endava",
-      "location": "Remote, us",
-      "region": "Remote",
-      "category": "Business Analysis & BI",
-      "score": 55,
-      "why": "Oblast: Business Analysis & BI. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Endava/744000167458085",
-      "posted_at": "2026-12-16T15:49:06.466Z",
-      "first_seen": "2026-12-16T21:45:17+00:00",
-      "visa_mentioned": false,
-      "source": "Endava"
     }
   ],
   "sources": [
     {
       "name": "Aleph",
-      "count": 6,
+      "count": 4,
       "status": "ok"
     },
     {
       "name": "Bosch",
-      "count": 23,
+      "count": 25,
       "status": "ok"
     },
     {
@@ -822,7 +792,7 @@
     },
     {
       "name": "Endava",
-      "count": 3,
+      "count": 2,
       "status": "ok"
     },
     {
@@ -847,7 +817,7 @@
     },
     {
       "name": "Wolt",
-      "count": 11,
+      "count": 10,
       "status": "ok"
     }
   ],
