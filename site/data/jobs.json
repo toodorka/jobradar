@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-21T16:57:12+00:00",
-  "job_count": 51,
+  "generated_at": "2026-12-22T01:27:10+00:00",
+  "job_count": 49,
   "jobs": [
     {
       "id": "c4da86e45a38a3e0",
@@ -184,21 +184,6 @@
       "source": "Wolt"
     },
     {
-      "id": "b2ccbb938cfcc7fd",
-      "title": "Site Reliability Engineering Manager",
-      "company": "Tide",
-      "location": "Lithuania",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 64,
-      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
-      "posted_at": "2026-12-15T02:19:34-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
       "id": "444171423802afc9",
       "title": "Site Reliability Engineering Manager",
       "company": "Tide",
@@ -208,6 +193,21 @@
       "score": 64,
       "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
+      "posted_at": "2026-12-15T02:19:34-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
+    },
+    {
+      "id": "b2ccbb938cfcc7fd",
+      "title": "Site Reliability Engineering Manager",
+      "company": "Tide",
+      "location": "Lithuania",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 64,
+      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
       "posted_at": "2026-12-15T02:19:34-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
@@ -529,21 +529,6 @@
       "source": "Bosch"
     },
     {
-      "id": "8c1f0ed364e4f988",
-      "title": "Logistics Forecast Planner",
-      "company": "Bosch",
-      "location": "Cluj, Jucu, ro",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: logistics.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166945769",
-      "posted_at": "2026-12-14T13:19:11.558Z",
-      "first_seen": "2026-12-14T15:40:31+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "0ecdf6b4c250963a",
       "title": "Senior Business Analyst (Payments/Insurance)",
       "company": "Endava",
@@ -557,21 +542,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Endava"
-    },
-    {
-      "id": "6d0a845595bd0f4f",
-      "title": "IT EDI Integration Project Coordinator",
-      "company": "Continental",
-      "location": "Lousado, Braga, pt",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Continental/744000166640279",
-      "posted_at": "2026-12-11T12:04:51.295Z",
-      "first_seen": "2026-12-11T16:25:48+00:00",
-      "visa_mentioned": false,
-      "source": "Continental"
     },
     {
       "id": "d14b96ae89f7885c",
@@ -739,21 +709,6 @@
       "source": "Bosch"
     },
     {
-      "id": "b491bcbb065a9fc4",
-      "title": "Pflichtpraktikum im Bereich HR-Digitalization und AI",
-      "company": "Bosch",
-      "location": "Schwieberdingen, BW, de",
-      "region": "EU",
-      "category": "Innovation & Transformation",
-      "score": 58,
-      "why": "Oblast: Innovation & Transformation. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000166947419",
-      "posted_at": "2026-12-14T13:26:35.855Z",
-      "first_seen": "2026-12-14T15:40:31+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "f5ff5536af63ee59",
       "title": "Relentlessly Curious Payments Operations Specialist",
       "company": "YNAB",
@@ -767,6 +722,21 @@
       "first_seen": "2026-12-18T13:54:29+00:00",
       "visa_mentioned": false,
       "source": "Remotive"
+    },
+    {
+      "id": "51b155d2624ce0c5",
+      "title": "Business Analyst",
+      "company": "Endava",
+      "location": "Remote, us",
+      "region": "Remote",
+      "category": "Business Analysis & BI",
+      "score": 55,
+      "why": "Oblast: Business Analysis & BI. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/Endava/744000168314302",
+      "posted_at": "2026-12-21T21:14:27.429Z",
+      "first_seen": "2026-12-22T01:27:10+00:00",
+      "visa_mentioned": false,
+      "source": "Endava"
     }
   ],
   "sources": [
@@ -777,12 +747,12 @@
     },
     {
       "name": "Bosch",
-      "count": 25,
+      "count": 23,
       "status": "ok"
     },
     {
       "name": "Continental",
-      "count": 6,
+      "count": 5,
       "status": "ok"
     },
     {
@@ -792,7 +762,7 @@
     },
     {
       "name": "Endava",
-      "count": 2,
+      "count": 3,
       "status": "ok"
     },
     {
