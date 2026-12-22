@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-22T15:00:10+00:00",
-  "job_count": 48,
+  "generated_at": "2026-12-22T23:50:31+00:00",
+  "job_count": 47,
   "jobs": [
     {
       "id": "c4da86e45a38a3e0",
@@ -34,21 +34,6 @@
       "source": "Wolt"
     },
     {
-      "id": "ebd3b364d8aeccc9",
-      "title": "Senior Specialist, Market Planning",
-      "company": "Wolt",
-      "location": "Helsinki, Finland",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
-      "posted_at": "2026-12-16T13:11:16-05:00",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
       "id": "d4a7fa8815154a25",
       "title": "Senior Specialist, Market Planning",
       "company": "Wolt",
@@ -59,6 +44,21 @@
       "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
       "posted_at": "2026-12-16T08:20:24-05:00",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "ebd3b364d8aeccc9",
+      "title": "Senior Specialist, Market Planning",
+      "company": "Wolt",
+      "location": "Helsinki, Finland",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
+      "posted_at": "2026-12-16T13:11:16-05:00",
       "first_seen": "2026-12-08T19:32:33+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
@@ -199,21 +199,6 @@
       "source": "Wolt"
     },
     {
-      "id": "b2ccbb938cfcc7fd",
-      "title": "Site Reliability Engineering Manager",
-      "company": "Tide",
-      "location": "Lithuania",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 64,
-      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
-      "posted_at": "2026-12-22T00:01:19-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
       "id": "444171423802afc9",
       "title": "Site Reliability Engineering Manager",
       "company": "Tide",
@@ -224,6 +209,21 @@
       "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
       "posted_at": "2026-12-15T02:19:34-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
+    },
+    {
+      "id": "b2ccbb938cfcc7fd",
+      "title": "Site Reliability Engineering Manager",
+      "company": "Tide",
+      "location": "Lithuania",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 64,
+      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+      "posted_at": "2026-12-22T00:01:19-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Tide"
@@ -304,6 +304,21 @@
       "source": "Bosch"
     },
     {
+      "id": "17106205dc646b87",
+      "title": "Partnership Operations Specialist - Microsoft Advertising",
+      "company": "Aleph",
+      "location": "Warsaw, Poland",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
+      "posted_at": null,
+      "first_seen": "2026-12-19T13:15:25+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
       "id": "199275746a5300a6",
       "title": "Market Operations Technician",
       "company": "Continental",
@@ -362,21 +377,6 @@
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
       "source": "Continental"
-    },
-    {
-      "id": "17106205dc646b87",
-      "title": "Partnership Operations Specialist - Microsoft Advertising",
-      "company": "Aleph",
-      "location": "Warsaw, Poland",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
     },
     {
       "id": "41b852fc0fd1318b",
@@ -514,21 +514,6 @@
       "source": "Bosch"
     },
     {
-      "id": "31585872a8f4ddb8",
-      "title": "PreMaster Programm im Bereich operatives Supply Chain Management (w/m/div.)",
-      "company": "Bosch",
-      "location": "Reutlingen, BW, de",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167122569",
-      "posted_at": "2026-12-15T10:11:26.269Z",
-      "first_seen": "2026-12-15T14:41:10+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "0ecdf6b4c250963a",
       "title": "Senior Business Analyst (Payments/Insurance)",
       "company": "Endava",
@@ -557,6 +542,21 @@
       "first_seen": "2026-12-08T02:59:21+00:00",
       "visa_mentioned": false,
       "source": "Continental"
+    },
+    {
+      "id": "d726f3b590e75fe7",
+      "title": "Software Engineering Lead, Automation & Service Reliability (f/m)",
+      "company": "Bosch",
+      "location": "Warszawa, Województwo mazowieckie, pl",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 58,
+      "why": "Oblast: Quality & Engineering. Naziv pozicije odgovara iskustvu.",
+      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000168563575",
+      "posted_at": "2026-12-22T15:46:15.462Z",
+      "first_seen": "2026-12-22T23:50:31+00:00",
+      "visa_mentioned": false,
+      "source": "Bosch"
     },
     {
       "id": "e0b1e75b56a55509",
@@ -707,21 +707,6 @@
       "first_seen": "2026-12-18T13:54:29+00:00",
       "visa_mentioned": false,
       "source": "Remotive"
-    },
-    {
-      "id": "51b155d2624ce0c5",
-      "title": "Business Analyst",
-      "company": "Endava",
-      "location": "Remote, us",
-      "region": "Remote",
-      "category": "Business Analysis & BI",
-      "score": 55,
-      "why": "Oblast: Business Analysis & BI. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Endava/744000168314302",
-      "posted_at": "2026-12-21T21:14:27.429Z",
-      "first_seen": "2026-12-22T01:27:10+00:00",
-      "visa_mentioned": false,
-      "source": "Endava"
     }
   ],
   "sources": [
@@ -747,7 +732,7 @@
     },
     {
       "name": "Endava",
-      "count": 3,
+      "count": 2,
       "status": "ok"
     },
     {
