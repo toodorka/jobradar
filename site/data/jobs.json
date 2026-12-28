@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-27T22:53:03+00:00",
-  "job_count": 40,
+  "generated_at": "2026-12-28T08:08:06+00:00",
+  "job_count": 38,
   "jobs": [
     {
       "id": "d7c66f251abcc26e",
@@ -34,21 +34,6 @@
       "source": "Wolt"
     },
     {
-      "id": "d4a7fa8815154a25",
-      "title": "Senior Specialist, Market Planning",
-      "company": "Wolt",
-      "location": "Berlin, Germany",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 73,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
-      "posted_at": "2026-12-16T08:20:24-05:00",
-      "first_seen": "2026-12-08T19:32:33+00:00",
-      "visa_mentioned": false,
-      "source": "Wolt"
-    },
-    {
       "id": "ebd3b364d8aeccc9",
       "title": "Senior Specialist, Market Planning",
       "company": "Wolt",
@@ -59,6 +44,21 @@
       "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
       "url": "https://job-boards.greenhouse.io/wolt/jobs/8430232",
       "posted_at": "2026-12-16T13:11:16-05:00",
+      "first_seen": "2026-12-08T19:32:33+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
+      "id": "d4a7fa8815154a25",
+      "title": "Senior Specialist, Market Planning",
+      "company": "Wolt",
+      "location": "Berlin, Germany",
+      "region": "EU",
+      "category": "Supply Chain & Logistics",
+      "score": 73,
+      "why": "Oblast: Supply Chain & Logistics. Veštine: sql, excel, root cause, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8219943",
+      "posted_at": "2026-12-16T08:20:24-05:00",
       "first_seen": "2026-12-08T19:32:33+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
@@ -184,21 +184,6 @@
       "source": "Bosch"
     },
     {
-      "id": "444171423802afc9",
-      "title": "Site Reliability Engineering Manager",
-      "company": "Tide",
-      "location": "Bulgaria",
-      "region": "EU",
-      "category": "Quality & Engineering",
-      "score": 64,
-      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
-      "posted_at": "2026-12-24T03:34:07-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
-    },
-    {
       "id": "b2ccbb938cfcc7fd",
       "title": "Site Reliability Engineering Manager",
       "company": "Tide",
@@ -208,6 +193,21 @@
       "score": 64,
       "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
       "url": "https://job-boards.greenhouse.io/tide/jobs/8044352003",
+      "posted_at": "2026-12-24T03:34:07-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
+    },
+    {
+      "id": "444171423802afc9",
+      "title": "Site Reliability Engineering Manager",
+      "company": "Tide",
+      "location": "Bulgaria",
+      "region": "EU",
+      "category": "Quality & Engineering",
+      "score": 64,
+      "why": "Oblast: Quality & Engineering. Veštine: 8d, root cause.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/8044286003",
       "posted_at": "2026-12-24T03:34:07-05:00",
       "first_seen": "2026-11-22T18:30:46+00:00",
       "visa_mentioned": false,
@@ -379,21 +379,6 @@
       "source": "Bosch"
     },
     {
-      "id": "625b3b8a34a8ace4",
-      "title": "PreMaster Programm im Bereich Supply Chain Management (w/m/div)",
-      "company": "Bosch",
-      "location": "Reutlingen, Baden-Württemberg, de",
-      "region": "EU",
-      "category": "Supply Chain & Logistics",
-      "score": 61,
-      "why": "Oblast: Supply Chain & Logistics. Veštine: supply chain.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167655253",
-      "posted_at": "2026-12-17T11:52:51.265Z",
-      "first_seen": "2026-12-17T18:26:59+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "aea9576933569584",
       "title": "Sales Operations Spezialist für das Central Business Service (m/w/d)",
       "company": "Continental",
@@ -559,21 +544,6 @@
       "source": "Bosch"
     },
     {
-      "id": "4b8d9bf1b249bdfe",
-      "title": "Projekt koordinátor | Project Coordinator",
-      "company": "Bosch",
-      "location": "Hatvan, hu",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 58,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167626709",
-      "posted_at": "2026-12-17T09:38:10.192Z",
-      "first_seen": "2026-12-17T18:26:59+00:00",
-      "visa_mentioned": false,
-      "source": "Bosch"
-    },
-    {
       "id": "d14b96ae89f7885c",
       "title": "Integrated Assurance Mgr.",
       "company": "Continental",
@@ -612,7 +582,7 @@
     },
     {
       "name": "Bosch",
-      "count": 14,
+      "count": 12,
       "status": "ok"
     },
     {
