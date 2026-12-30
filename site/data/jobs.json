@@ -1,7 +1,7 @@
 {
   "app": "JobRadar",
-  "generated_at": "2026-12-30T07:55:14+00:00",
-  "job_count": 49,
+  "generated_at": "2026-12-30T20:15:27+00:00",
+  "job_count": 48,
   "jobs": [
     {
       "id": "9bb07efbf95f3592",
@@ -47,21 +47,6 @@
       "first_seen": "2026-12-29T20:47:33+00:00",
       "visa_mentioned": false,
       "source": "Bosch"
-    },
-    {
-      "id": "d7c66f251abcc26e",
-      "title": "Manager, Analytics, Fraud, UK Market",
-      "company": "Tide",
-      "location": "Bulgaria",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 73,
-      "why": "Oblast: Business Analysis & BI. Veštine: sql, excel, kpi, reporting.",
-      "url": "https://job-boards.greenhouse.io/tide/jobs/7834726003",
-      "posted_at": "2026-12-15T01:49:14-05:00",
-      "first_seen": "2026-12-08T02:59:21+00:00",
-      "visa_mentioned": false,
-      "source": "Tide"
     },
     {
       "id": "5182bdf7dc04a191",
@@ -122,6 +107,21 @@
       "first_seen": "2026-12-11T16:25:48+00:00",
       "visa_mentioned": false,
       "source": "Wolt"
+    },
+    {
+      "id": "d7c66f251abcc26e",
+      "title": "Manager, Analytics, Fraud, UK Market",
+      "company": "Tide",
+      "location": "Bulgaria",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 73,
+      "why": "Oblast: Business Analysis & BI. Veštine: sql, excel, kpi, reporting.",
+      "url": "https://job-boards.greenhouse.io/tide/jobs/7834726003",
+      "posted_at": "2026-12-15T01:49:14-05:00",
+      "first_seen": "2026-12-08T02:59:21+00:00",
+      "visa_mentioned": false,
+      "source": "Tide"
     },
     {
       "id": "e62ea208163b0ff2",
@@ -229,6 +229,21 @@
       "source": "Bosch"
     },
     {
+      "id": "eccfc6f1c93d61e2",
+      "title": "Operations Associate, Courier Onboarding",
+      "company": "Wolt",
+      "location": "Zagreb, Croatia",
+      "region": "EU",
+      "category": "Operations & Projects",
+      "score": 64,
+      "why": "Oblast: Operations & Projects. Veštine: excel, operations.",
+      "url": "https://job-boards.greenhouse.io/wolt/jobs/8392867",
+      "posted_at": "2026-12-16T08:20:24-05:00",
+      "first_seen": "2026-11-22T18:30:46+00:00",
+      "visa_mentioned": false,
+      "source": "Wolt"
+    },
+    {
       "id": "b2ccbb938cfcc7fd",
       "title": "Site Reliability Engineering Manager",
       "company": "Tide",
@@ -259,19 +274,49 @@
       "source": "Tide"
     },
     {
-      "id": "eccfc6f1c93d61e2",
-      "title": "Operations Associate, Courier Onboarding",
-      "company": "Wolt",
-      "location": "Zagreb, Croatia",
+      "id": "ed4961734f179cd9",
+      "title": "Security Operations & Incident Response Analyst",
+      "company": "Aleph",
+      "location": "Madrid, Spain",
       "region": "EU",
       "category": "Operations & Projects",
       "score": 64,
-      "why": "Oblast: Operations & Projects. Veštine: excel, operations.",
-      "url": "https://job-boards.greenhouse.io/wolt/jobs/8392867",
-      "posted_at": "2026-12-16T08:20:24-05:00",
-      "first_seen": "2026-11-22T18:30:46+00:00",
+      "why": "Oblast: Operations & Projects. Veštine: reporting, operations.",
+      "url": "https://jobs.lever.co/aleph/3e87ccca-192b-4559-8911-214b56ad4039",
+      "posted_at": null,
+      "first_seen": "2026-12-19T13:15:25+00:00",
       "visa_mentioned": false,
-      "source": "Wolt"
+      "source": "Aleph"
+    },
+    {
+      "id": "36154f8de869f800",
+      "title": "Senior Accountant (Finance & Reporting) - Latvia",
+      "company": "Aleph",
+      "location": "Riga, Latvia",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 64,
+      "why": "Oblast: Business Analysis & BI. Veštine: reporting, operations.",
+      "url": "https://jobs.lever.co/aleph/f9f836a0-f1ee-4434-85b4-479d0ad78863",
+      "posted_at": null,
+      "first_seen": "2026-12-19T13:15:25+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
+    },
+    {
+      "id": "bd4046c0c2eca414",
+      "title": "Specialist, Data Intelligence & Analytics",
+      "company": "Aleph",
+      "location": "Riga, Latvia",
+      "region": "EU",
+      "category": "Business Analysis & BI",
+      "score": 64,
+      "why": "Oblast: Business Analysis & BI. Veštine: sql, reporting.",
+      "url": "https://jobs.lever.co/aleph/d4b2f0c4-cb87-4682-93d5-5e52be18dfde",
+      "posted_at": null,
+      "first_seen": "2026-12-19T13:15:25+00:00",
+      "visa_mentioned": false,
+      "source": "Aleph"
     },
     {
       "id": "399562dd8843e548",
@@ -349,45 +394,15 @@
       "source": "Bosch"
     },
     {
-      "id": "ed4961734f179cd9",
-      "title": "Security Operations & Incident Response Analyst",
+      "id": "17106205dc646b87",
+      "title": "Partnership Operations Specialist - Microsoft Advertising",
       "company": "Aleph",
-      "location": "Madrid, Spain",
+      "location": "Warsaw, Poland",
       "region": "EU",
       "category": "Operations & Projects",
-      "score": 64,
-      "why": "Oblast: Operations & Projects. Veštine: reporting, operations.",
-      "url": "https://jobs.lever.co/aleph/3e87ccca-192b-4559-8911-214b56ad4039",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "36154f8de869f800",
-      "title": "Senior Accountant (Finance & Reporting) - Latvia",
-      "company": "Aleph",
-      "location": "Riga, Latvia",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 64,
-      "why": "Oblast: Business Analysis & BI. Veštine: reporting, operations.",
-      "url": "https://jobs.lever.co/aleph/f9f836a0-f1ee-4434-85b4-479d0ad78863",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
-      "id": "bd4046c0c2eca414",
-      "title": "Specialist, Data Intelligence & Analytics",
-      "company": "Aleph",
-      "location": "Riga, Latvia",
-      "region": "EU",
-      "category": "Business Analysis & BI",
-      "score": 64,
-      "why": "Oblast: Business Analysis & BI. Veštine: sql, reporting.",
-      "url": "https://jobs.lever.co/aleph/d4b2f0c4-cb87-4682-93d5-5e52be18dfde",
+      "score": 61,
+      "why": "Oblast: Operations & Projects. Veštine: operations.",
+      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
       "posted_at": null,
       "first_seen": "2026-12-19T13:15:25+00:00",
       "visa_mentioned": false,
@@ -604,21 +619,6 @@
       "source": "Bosch"
     },
     {
-      "id": "17106205dc646b87",
-      "title": "Partnership Operations Specialist - Microsoft Advertising",
-      "company": "Aleph",
-      "location": "Warsaw, Poland",
-      "region": "EU",
-      "category": "Operations & Projects",
-      "score": 61,
-      "why": "Oblast: Operations & Projects. Veštine: operations.",
-      "url": "https://jobs.lever.co/aleph/88ab16c4-c831-439d-a198-14095e84ae69",
-      "posted_at": null,
-      "first_seen": "2026-12-19T13:15:25+00:00",
-      "visa_mentioned": false,
-      "source": "Aleph"
-    },
-    {
       "id": "0ecdf6b4c250963a",
       "title": "Senior Business Analyst (Payments/Insurance)",
       "company": "Endava",
@@ -722,21 +722,6 @@
       "first_seen": "2026-12-30T07:55:14+00:00",
       "visa_mentioned": false,
       "source": "Endava"
-    },
-    {
-      "id": "f6f47c12fced4a06",
-      "title": "Project Manager",
-      "company": "Endava",
-      "location": "Remote, us",
-      "region": "Remote",
-      "category": "Operations & Projects",
-      "score": 55,
-      "why": "Oblast: Operations & Projects. Naziv pozicije odgovara iskustvu.",
-      "url": "https://jobs.smartrecruiters.com/Endava/744000169234809",
-      "posted_at": "2026-12-29T13:57:59.582Z",
-      "first_seen": "2026-12-29T20:47:33+00:00",
-      "visa_mentioned": false,
-      "source": "Endava"
     }
   ],
   "sources": [
@@ -762,7 +747,7 @@
     },
     {
       "name": "Endava",
-      "count": 4,
+      "count": 3,
       "status": "ok"
     },
     {
